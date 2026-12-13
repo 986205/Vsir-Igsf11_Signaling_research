@@ -1,0 +1,53 @@
+library	cell_type	Freq	pct_of_library
+Sham_M	Microglial cells	3489	74.81
+Sham_F	Microglial cells	2926	74.19
+Stroke_M	Microglial cells	1716	44.58
+Stroke_F	Microglial cells	1689	36.81
+Sham_M	Disease-associated microglia	355	7.61
+Sham_F	Disease-associated microglia	202	5.12
+Stroke_M	Disease-associated microglia	1784	46.35
+Stroke_F	Disease-associated microglia	2361	51.46
+Sham_M	Neutrophils	4	0.09
+Sham_F	Neutrophils	3	0.08
+Stroke_M	Neutrophils	65	1.69
+Stroke_F	Neutrophils	111	2.42
+Sham_M	Astrocytes	33	0.71
+Sham_F	Astrocytes	20	0.51
+Stroke_M	Astrocytes	7	0.18
+Stroke_F	Astrocytes	2	0.04
+Sham_M	Oligodendrocytes	20	0.43
+Sham_F	Oligodendrocytes	254	6.44
+Stroke_M	Oligodendrocytes	3	0.08
+Stroke_F	Oligodendrocytes	4	0.09
+Sham_M	OPC	0	0
+Sham_F	OPC	0	0
+Stroke_M	OPC	0	0
+Stroke_F	OPC	0	0
+Sham_M	Neuron	149	3.19
+Sham_F	Neuron	343	8.7
+Stroke_M	Neuron	15	0.39
+Stroke_F	Neuron	20	0.44
+Sham_M	Choroid plexus cells	469	10.06
+Sham_F	Choroid plexus cells	105	2.66
+Stroke_M	Choroid plexus cells	41	1.07
+Stroke_F	Choroid plexus cells	79	1.72
+Sham_M	Endothelial cells	0	0
+Sham_F	Endothelial cells	0	0
+Stroke_M	Endothelial cells	0	0
+Stroke_F	Endothelial cells	0	0
+Sham_M	CD4+ T cells	12	0.26
+Sham_F	CD4+ T cells	9	0.23
+Stroke_M	CD4+ T cells	25	0.65
+Stroke_F	CD4+ T cells	35	0.76
+Sham_M	CD8+ T / NK cells	35	0.75
+Sham_F	CD8+ T / NK cells	19	0.48
+Stroke_M	CD8+ T / NK cells	65	1.69
+Stroke_F	CD8+ T / NK cells	101	2.2
+Sham_M	B cells	0	0
+Sham_F	B cells	0	0
+Stroke_M	B cells	0	0
+Stroke_F	B cells	0	0
+Sham_M	Engrafted macrophages	98	2.1
+Sham_F	Engrafted macrophages	63	1.6
+Stroke_M	Engrafted macrophages	128	3.33
+Stroke_F	Engrafted macrophages	186	4.05

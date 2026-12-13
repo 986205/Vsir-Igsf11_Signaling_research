@@ -1,0 +1,7 @@
+source	target	ligand	receptor	prob	pval	interaction_name	interaction_name_2	pathway_name	annotation	evidence	library
+Microglial cells	Disease-associated microglia	Vsir	Igsf11	2.73745149591503e-05	0.02	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Sham_M
+Astrocytes	Disease-associated microglia	Vsir	Igsf11	2.54541876085883e-05	0.02	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Sham_M
+Oligodendrocytes	Disease-associated microglia	Vsir	Igsf11	2.43350010135162e-05	0.04	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Sham_M
+Microglial cells	Oligodendrocytes	Vsir	Igsf11	0.00211120694694466	0.02	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Sham_M
+Astrocytes	Oligodendrocytes	Vsir	Igsf11	0.00196339240325381	0.02	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Sham_M
+Oligodendrocytes	Oligodendrocytes	Vsir	Igsf11	0.00187722462414342	0.03	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Sham_M

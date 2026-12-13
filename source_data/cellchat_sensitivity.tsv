@@ -1,0 +1,5 @@
+condition	population_definition	n_cells	n_pathways	vista_n_pairs	vista_total_prob	neu_to_micro_n	neu_to_micro_prob
+Sham	all cell types	8608	101	8	0.008578	0	NA
+Sham	oligodendrocytes removed	8334	100	0	0	0	NA
+Stroke	all cell types	8437	85	13	0.051134	2	4.798e-05
+Stroke	oligodendrocytes removed	8430	82	11	0.051067	2	4.798e-05

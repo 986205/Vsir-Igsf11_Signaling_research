@@ -1,0 +1,27 @@
+group	cell_type	Freq	pct_of_group
+Sham	Microglial cells	6415	74.52
+Stroke	Microglial cells	3405	40.36
+Sham	Disease-associated microglia	557	6.47
+Stroke	Disease-associated microglia	4145	49.13
+Sham	Neutrophils	7	0.08
+Stroke	Neutrophils	176	2.09
+Sham	Astrocytes	53	0.62
+Stroke	Astrocytes	9	0.11
+Sham	Oligodendrocytes	274	3.18
+Stroke	Oligodendrocytes	7	0.08
+Sham	OPC	0	0
+Stroke	OPC	0	0
+Sham	Neuron	492	5.72
+Stroke	Neuron	35	0.41
+Sham	Choroid plexus cells	574	6.67
+Stroke	Choroid plexus cells	120	1.42
+Sham	Endothelial cells	0	0
+Stroke	Endothelial cells	0	0
+Sham	CD4+ T cells	21	0.24
+Stroke	CD4+ T cells	60	0.71
+Sham	CD8+ T / NK cells	54	0.63
+Stroke	CD8+ T / NK cells	166	1.97
+Sham	B cells	0	0
+Stroke	B cells	0	0
+Sham	Engrafted macrophages	161	1.87
+Stroke	Engrafted macrophages	314	3.72

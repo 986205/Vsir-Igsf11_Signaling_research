@@ -1,0 +1,14 @@
+cell_type	n_Sham	n_Stroke	analysed	n_up	n_down
+Microglial cells	6415	3405	yes	878	1851
+Disease-associated microglia	557	4145	yes	1553	659
+Neutrophils	7	176	no (n < 10 per group)	NA	NA
+Astrocytes	53	9	no (n < 10 per group)	NA	NA
+Oligodendrocytes	274	7	no (n < 10 per group)	NA	NA
+OPC	0	0	no (n < 10 per group)	NA	NA
+Neuron	492	35	yes	12	40
+Choroid plexus cells	574	120	yes	99	20
+Endothelial cells	0	0	no (n < 10 per group)	NA	NA
+CD4+ T cells	21	60	yes	2	1
+CD8+ T / NK cells	54	166	yes	121	237
+B cells	0	0	no (n < 10 per group)	NA	NA
+Engrafted macrophages	161	314	yes	362	186

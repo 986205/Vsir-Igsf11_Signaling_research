@@ -1,0 +1,31 @@
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Large binaries — these live on Zenodo, never in git
+*.rds
+*.RDS
+*.rda
+*.tif
+*.tiff
+*.zip
+*.tar
+*.gz
+
+# Manuscript artefacts produced by the builders
+*.docx
+*.doc
+~$*
+.~*.docx
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*~

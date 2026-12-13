@@ -1,0 +1,5 @@
+library	GSM	group	sex	cells_raw_lane	cells_after_create	removed_by_unused_line	cells_after_qc	pct_retained	doublets_detected	median_nFeature	median_percent_mt
+Sham_F	GSM8262819	Sham	Female	4562	4557	2625	4128	90.5	184	2452	2.04
+Stroke_F	GSM8262820	Stroke	Female	5931	5924	4606	4989	84.1	401	2887	4.11
+Sham_M	GSM8262821	Sham	Male	5000	5000	1933	4935	98.7	271	2355	1.27
+Stroke_M	GSM8262822	Stroke	Male	4944	4938	3795	4124	83.4	275	2851	4.09

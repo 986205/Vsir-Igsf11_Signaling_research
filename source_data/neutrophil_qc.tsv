@@ -1,0 +1,25 @@
+metric	value
+cells assigned to Neutrophils	183
+of which from Sham libraries	7
+of which from Stroke libraries	176
+median nFeature_RNA	1384
+median percent.mt	0.89
+median doublet score	0
+% flagged as doublet (excluded)	0
+libraries contributing (>=1 cell)	4
+mean expr: S100a8	315.987
+mean expr: S100a9	323.761
+mean expr: Cxcr2	23.983
+mean expr: Csf3r	24.449
+mean expr: Ngp	12.401
+mean expr: Camp	13.427
+mean expr: Mmp9	25.534
+mean expr: Ly6g	0.235
+mean expr: Itgam	6.286
+mean expr: Itgb2	4.501
+mean expr: H2-Ab1	0.205
+mean expr: Cd74	0.759
+mean expr: Tmem119	0.236
+mean expr: P2ry12	1.521
+mean expr: Cx3cr1	1.137
+mean expr: Ptprc	16.434

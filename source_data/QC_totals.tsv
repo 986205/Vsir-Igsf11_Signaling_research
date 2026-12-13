@@ -1,0 +1,6 @@
+step	cells
+raw barcodes (4 lanes)	20437
+after CreateSeuratObject (min.cells=3, min.features=200)	20419
+after adopted QC (nFeature 200-6000, mt% < 10)	18176
+doublets flagged (retained for downstream with flag)	1131
+cells removed by the unused legacy line (nFeature 200-2500 & mt% < 5)	12959

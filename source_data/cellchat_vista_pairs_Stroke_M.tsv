@@ -1,0 +1,11 @@
+source	target	ligand	receptor	prob	pval	interaction_name	interaction_name_2	pathway_name	annotation	evidence	library
+Microglial cells	Microglial cells	Vsir	Igsf11	2.08743082397634e-05	0.02	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Stroke_M
+Microglial cells	Disease-associated microglia	Vsir	Igsf11	2.96191145584841e-05	0	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Stroke_M
+Neutrophils	Disease-associated microglia	Vsir	Igsf11	2.71964307791574e-05	0	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Stroke_M
+Microglial cells	Astrocytes	Vsir	Igsf11	0.00723358183421096	0	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Stroke_M
+Disease-associated microglia	Astrocytes	Vsir	Igsf11	0.00448703386273576	0	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Stroke_M
+Neutrophils	Astrocytes	Vsir	Igsf11	0.00664583000446966	0	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Stroke_M
+Astrocytes	Astrocytes	Vsir	Igsf11	0.00192596666216474	0.03	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Stroke_M
+Neuron	Astrocytes	Vsir	Igsf11	0.00139658471648243	0.04	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Stroke_M
+CD8+ T / NK cells	Astrocytes	Vsir	Igsf11	0.00170285212269421	0.03	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Stroke_M
+Engrafted macrophages	Astrocytes	Vsir	Igsf11	0.00384376858386536	0	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Stroke_M

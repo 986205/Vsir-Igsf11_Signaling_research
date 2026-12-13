@@ -1,0 +1,3 @@
+source	target	ligand	receptor	prob	pval	interaction_name	interaction_name_2	pathway_name	annotation	evidence	condition
+Neutrophils	Microglial cells	Vsir	Igsf11	1.87963181030652e-05	0.01	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Stroke
+Neutrophils	Disease-associated microglia	Vsir	Igsf11	2.91805343070508e-05	0	VSIR_IGSF11	Vsir  - Igsf11	VISTA	Cell-Cell Contact	KEGG: mmu04514	Stroke

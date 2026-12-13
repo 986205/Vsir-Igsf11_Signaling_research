@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or the accompanying data, please cite the article below."
+title: "scRNA-seq Analysis Reveals Vsir-Igsf11 Signaling between Neutrophils and Microglia in Ischemic Stroke"
+type: software
+authors:
+  - family-names: Shen
+    given-names: Jiajia
+  - family-names: Liang
+    given-names: Huaqian
+  - family-names: Ma
+    given-names: Linghua
+  - family-names: Lin
+    given-names: Fusheng
+  - family-names: Zeng
+    given-names: Guixiang
+  - family-names: Yang
+    given-names: Mingyue
+  - family-names: Huang
+    given-names: Mingtian
+  - family-names: Lin
+    given-names: Wenxian
+  - family-names: Song
+    given-names: Jian
+  - family-names: He
+    given-names: Ningyu
+  - family-names: Meng
+    given-names: Lingzhang
+    orcid: "https://orcid.org/0009-0005-4155-192X"
+repository-code: "https://github.com/986205/Vsir-Igsf11_Signaling_research"
+license: MIT
+keywords:
+  - ischemic stroke
+  - single-cell RNA sequencing
+  - neutrophils
+  - microglia
+  - cell-cell communication
+  - Vsir
+  - Igsf11

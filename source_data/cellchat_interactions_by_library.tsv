@@ -1,0 +1,5 @@
+library	group	sex	n_cells	n_interactions	total_probability	n_pathways
+Sham_M	Sham	Male	4664	2941	38.6141	102
+Sham_F	Sham	Female	3944	2447	37.5127	99
+Stroke_M	Stroke	Male	3849	2041	27.0695	90
+Stroke_F	Stroke	Female	4586	1753	27.3362	85

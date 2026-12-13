@@ -1,0 +1,6 @@
+item	value
+CellChatDB.mouse version (package)	2.2.0.9001
+n interaction entries in database	3379
+n entries in pathway 'VISTA'	1
+VISTA ligand-receptor pairs available	Vsir - Igsf11
+note	The VISTA pathway contains a single curated pair, so a pair can be 'the top contributor to VISTA' without being a dominant pathway. This is now stated explicitly in the Results and legends.
