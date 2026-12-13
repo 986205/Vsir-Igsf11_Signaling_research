@@ -48,9 +48,10 @@ Ly6G VISTA     {Ctrl, Stroke}/   DAPI, Ly6G, VISTA, composite
 The `* Results.txt` files are the unmodified ImageJ outputs (area, mean grey value, integrated
 density per channel). **Rows are labelled by imaging field only** (`pic3`, `pic6`, `pic10-1`,
 …); the files carry no Sham/Stroke column. The `used/` and `good use/` subfolders identify the
-fields selected as representative. The per-animal grouping used for the quantitative panels is
-supplied as a separate mapping file with the deposit; where a field could not be assigned to an
-animal from the laboratory records, this is stated in that file rather than inferred.
+fields selected as representative. The field → animal → group mapping is the one item still
+being reconstructed from the laboratory records; it is supplied to the Editor as a separate
+table, and any field that cannot be assigned from those records is marked as unassigned rather
+than inferred.
 
 ## 4. What is *not* available
 
